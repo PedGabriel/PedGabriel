@@ -2,7 +2,7 @@
 
 # Olá!
 
-Sou estudante de **Informática para Internet** no **Instituto Federal Catarinense (IFC)**.
+Formado em **Informática para Internet** no **Instituto Federal Catarinense (IFC)**.
 
 </div>
 
